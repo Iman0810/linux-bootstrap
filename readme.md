@@ -5,7 +5,7 @@ A cross-distro Linux post-installation automation tool written in Go.
 The goal of **Linux Bootstrap** is to automate the common setup tasks performed after installing a fresh Linux distribution, while detecting the system and adapting to its environment.
 
 ## Current Status
-Active Development
+Temporary on hold
 
 🚧 **Early development**
 
